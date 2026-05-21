@@ -1,0 +1,767 @@
+[
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T12:53:41.779Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 0,
+    "language": "en",
+    "action": "session_start",
+    "details": {
+      "userName": "Jaelfe"
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T12:59:15.083Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 0,
+    "language": "de",
+    "action": "pre_test_complete",
+    "details": {
+      "answers": [
+        {
+          "questionId": "q1",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 3
+        },
+        {
+          "questionId": "q2",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q3",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q4",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q5",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q6",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q7",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "q8",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "q9",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        }
+      ],
+      "totalQuestions": 9,
+      "answeredCount": 9
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:03:40.596Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 1,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "attempt": 1,
+      "rules": [
+        {
+          "key": "HabitatTemperature",
+          "requiredState": "high",
+          "label": "High Temp"
+        },
+        {
+          "key": "Attack",
+          "requiredState": "high",
+          "label": "High Attack"
+        },
+        {
+          "key": "Speed",
+          "requiredState": "high",
+          "label": "High Speed"
+        }
+      ],
+      "fireCorrect": 22,
+      "fireTotal": 25,
+      "nonFireCorrect": 72,
+      "nonFireTotal": 75,
+      "totalCorrect": 94,
+      "totalPokemon": 100,
+      "accuracy": 94
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:04:17.689Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "N",
+    "cardSymbol": "N",
+    "pokemonName": "Charizard",
+    "prediction": "not-fire",
+    "actualType": "fire",
+    "isCorrect": false,
+    "matchedRules": 2,
+    "totalRules": 3
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:05:26.116Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "Z",
+    "cardSymbol": "Z",
+    "pokemonName": "Dialga",
+    "prediction": "not-fire",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 2,
+    "totalRules": 3
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:06:21.568Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "Y",
+    "cardSymbol": "Y",
+    "pokemonName": "Dragonite",
+    "prediction": "not-fire",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 2,
+    "totalRules": 3
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:13:21.770Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 2,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "rules": {
+        "fire": [
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "high",
+            "label": "High Temp"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "low",
+            "label": "Low Defense"
+          }
+        ],
+        "water": [
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "low",
+            "label": "Low Speed"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          }
+        ],
+        "grass": [
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          },
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "low",
+            "label": "Low Temp"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "low",
+            "label": "Low Speed"
+          }
+        ],
+        "dragon": [
+          {
+            "key": "HasWings",
+            "requiredState": "high",
+            "label": "Has Wings"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "high",
+            "label": "High Altitude"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "high",
+            "label": "High Speed"
+          }
+        ]
+      },
+      "overallCorrect": 66,
+      "total": 100,
+      "overallAccuracy": 66,
+      "perTypeCorrect": {
+        "fire": 22,
+        "water": 0,
+        "grass": 23,
+        "dragon": 21
+      },
+      "perTypeTotal": {
+        "fire": 25,
+        "water": 25,
+        "grass": 25,
+        "dragon": 25
+      },
+      "perTypeAccuracy": {
+        "fire": 88,
+        "water": 0,
+        "grass": 92,
+        "dragon": 84
+      },
+      "tieCount": 10
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:14:29.258Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 2,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "rules": {
+        "fire": [
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "high",
+            "label": "High Temp"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "low",
+            "label": "Low Defense"
+          }
+        ],
+        "water": [
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          },
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "low",
+            "label": "Low Temp"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          }
+        ],
+        "grass": [
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          },
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "low",
+            "label": "Low Temp"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "low",
+            "label": "Low Speed"
+          }
+        ],
+        "dragon": [
+          {
+            "key": "HasWings",
+            "requiredState": "high",
+            "label": "Has Wings"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "high",
+            "label": "High Altitude"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "high",
+            "label": "High Speed"
+          }
+        ]
+      },
+      "overallCorrect": 87,
+      "total": 100,
+      "overallAccuracy": 87,
+      "perTypeCorrect": {
+        "fire": 22,
+        "water": 21,
+        "grass": 23,
+        "dragon": 21
+      },
+      "perTypeTotal": {
+        "fire": 25,
+        "water": 25,
+        "grass": 25,
+        "dragon": 25
+      },
+      "perTypeAccuracy": {
+        "fire": 88,
+        "water": 84,
+        "grass": 92,
+        "dragon": 84
+      },
+      "tieCount": 4
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:15:09.583Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "U",
+    "cardSymbol": "U",
+    "pokemonName": "Deerling",
+    "prediction": "water",
+    "actualType": "grass",
+    "isCorrect": false,
+    "matchedRules": 5,
+    "totalRules": 16
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:15:59.920Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "Q",
+    "cardSymbol": "Q",
+    "pokemonName": "Wailmer",
+    "prediction": "grass",
+    "actualType": "water",
+    "isCorrect": false,
+    "matchedRules": 8,
+    "totalRules": 16
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:26:08.689Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 3,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "type": "fire",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "water",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "grass",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "dragon",
+          "isPure": true,
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 1,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": 1,
+          "HabitatAltitude": 2,
+          "HabitatTemperature": -1
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:26:41.968Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "O",
+    "cardSymbol": "O",
+    "pokemonName": "Growlithe",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 66,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:29:08.150Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "X",
+    "cardSymbol": "X",
+    "pokemonName": "Rayquaza",
+    "prediction": "dragon",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 96,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:29:38.151Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "T",
+    "cardSymbol": "T",
+    "pokemonName": "Petilil",
+    "prediction": "grass",
+    "actualType": "grass",
+    "isCorrect": true,
+    "matchedRules": 45,
+    "totalRules": 100
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:32:28.499Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 4,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "card": "F",
+          "type": "dragon",
+          "dataCount": 20
+        },
+        {
+          "card": "D",
+          "type": "water",
+          "dataCount": 20
+        },
+        {
+          "card": "E",
+          "type": "grass",
+          "dataCount": 20
+        },
+        {
+          "card": "C",
+          "type": "fire",
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": 1,
+          "HabitatAltitude": 2,
+          "HabitatTemperature": -1
+        }
+      },
+      "correct": 87,
+      "total": 100,
+      "accuracy": 87,
+      "byType": {
+        "fire": {
+          "total": 25,
+          "correct": 22
+        },
+        "water": {
+          "total": 25,
+          "correct": 20
+        },
+        "grass": {
+          "total": 25,
+          "correct": 22
+        },
+        "dragon": {
+          "total": 25,
+          "correct": 23
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:33:27.997Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "L",
+    "cardSymbol": "L",
+    "pokemonName": "Ponyta",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 83,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:33:45.847Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "M",
+    "cardSymbol": "M",
+    "pokemonName": "Ninetales",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 76,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:34:04.827Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "W",
+    "cardSymbol": "W",
+    "pokemonName": "Leafeon",
+    "prediction": "water",
+    "actualType": "grass",
+    "isCorrect": false,
+    "matchedRules": 36,
+    "totalRules": 100
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:36:42.599Z",
+    "userId": "Jaelfe",
+    "zoneNumber": 0,
+    "language": "de",
+    "action": "post_test_complete",
+    "details": {
+      "answers": [
+        {
+          "questionId": "q1",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q2",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q3",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q4",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q5",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q6",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q7",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        },
+        {
+          "questionId": "q8",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        },
+        {
+          "questionId": "q9",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "f1",
+          "type": "mcq",
+          "mcqSelectedIndex": 4
+        },
+        {
+          "questionId": "f2",
+          "type": "mcq",
+          "mcqSelectedIndex": 4
+        },
+        {
+          "questionId": "f3",
+          "type": "mcq",
+          "mcqSelectedIndex": 5
+        },
+        {
+          "questionId": "f4",
+          "type": "mcq",
+          "mcqSelectedIndex": 4
+        },
+        {
+          "questionId": "f5",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        }
+      ],
+      "totalQuestions": 14,
+      "answeredCount": 14
+    }
+  }
+]

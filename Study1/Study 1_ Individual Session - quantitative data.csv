@@ -1,4 +1,5 @@
 PID,TestType,QID,Score,Confidence
+1,Pre,1,,3
 1,Pre,2,0,
 1,Pre,3,0,
 1,Pre,4,0,
@@ -7,6 +8,7 @@ PID,TestType,QID,Score,Confidence
 1,Pre,7,0,
 1,Pre,8,1,
 1,Pre,9,,2
+1,Post,1,,5
 1,Post,2,1,
 1,Post,3,1,
 1,Post,4,1,
@@ -15,6 +17,7 @@ PID,TestType,QID,Score,Confidence
 1,Post,7,1,
 1,Post,8,1,
 1,Post,9,,4
+2,Pre,1,,3.5
 2,Pre,2,1,
 2,Pre,3,1,
 2,Pre,4,0,
@@ -23,6 +26,7 @@ PID,TestType,QID,Score,Confidence
 2,Pre,7,1,
 2,Pre,8,1,
 2,Pre,9,,1
+2,Post,1,,4
 2,Post,2,1,
 2,Post,3,1,
 2,Post,4,0,
@@ -31,6 +35,7 @@ PID,TestType,QID,Score,Confidence
 2,Post,7,1,
 2,Post,8,0,
 2,Post,9,,4
+3,Pre,1,,3.5
 3,Pre,2,0,
 3,Pre,3,0,
 3,Pre,4,0,
@@ -39,6 +44,7 @@ PID,TestType,QID,Score,Confidence
 3,Pre,7,1,
 3,Pre,8,0,
 3,Pre,9,,1
+3,Post,1,,4
 3,Post,2,0,
 3,Post,3,0,
 3,Post,4,0,
@@ -47,6 +53,7 @@ PID,TestType,QID,Score,Confidence
 3,Post,7,0,
 3,Post,8,1,
 3,Post,9,,3
+4,Pre,1,,3.5
 4,Pre,2,1,
 4,Pre,3,1,
 4,Pre,4,1,
@@ -55,6 +62,7 @@ PID,TestType,QID,Score,Confidence
 4,Pre,7,1,
 4,Pre,8,1,
 4,Pre,9,,3
+4,Post,1,,5
 4,Post,2,1,
 4,Post,3,1,
 4,Post,4,1,
@@ -63,6 +71,7 @@ PID,TestType,QID,Score,Confidence
 4,Post,7,1,
 4,Post,8,1,
 4,Post,9,,5
+5,Pre,1,,2.5
 5,Pre,2,1,
 5,Pre,3,1,
 5,Pre,4,1,
@@ -71,6 +80,7 @@ PID,TestType,QID,Score,Confidence
 5,Pre,7,0,
 5,Pre,8,1,
 5,Pre,9,,4
+5,Post,1,,4.5
 5,Post,2,1,
 5,Post,3,1,
 5,Post,4,1,
@@ -79,6 +89,7 @@ PID,TestType,QID,Score,Confidence
 5,Post,7,0,
 5,Post,8,1,
 5,Post,9,,4
+6,Pre,1,,4.5
 6,Pre,2,1,
 6,Pre,3,1,
 6,Pre,4,1,
@@ -87,6 +98,7 @@ PID,TestType,QID,Score,Confidence
 6,Pre,7,1,
 6,Pre,8,1,
 6,Pre,9,,4
+6,Post,1,,4.75
 6,Post,2,1,
 6,Post,3,1,
 6,Post,4,1,
@@ -95,6 +107,7 @@ PID,TestType,QID,Score,Confidence
 6,Post,7,1,
 6,Post,8,1,
 6,Post,9,,5
+7,Pre,1,,3.5
 7,Pre,2,0,
 7,Pre,3,1,
 7,Pre,4,1,
@@ -103,6 +116,7 @@ PID,TestType,QID,Score,Confidence
 7,Pre,7,1,
 7,Pre,8,1,
 7,Pre,9,,4
+7,Post,1,,3.5
 7,Post,2,0,
 7,Post,3,1,
 7,Post,4,1,
@@ -111,6 +125,7 @@ PID,TestType,QID,Score,Confidence
 7,Post,7,1,
 7,Post,8,1,
 7,Post,9,,5
+8,Pre,1,,3.25
 8,Pre,2,1,
 8,Pre,3,1,
 8,Pre,4,1,
@@ -119,6 +134,7 @@ PID,TestType,QID,Score,Confidence
 8,Pre,7,1,
 8,Pre,8,1,
 8,Pre,9,,3
+8,Post,1,,4.75
 8,Post,2,1,
 8,Post,3,1,
 8,Post,4,1,
@@ -127,6 +143,7 @@ PID,TestType,QID,Score,Confidence
 8,Post,7,1,
 8,Post,8,1,
 8,Post,9,,4
+9,Pre,1,,1
 9,Pre,2,1,
 9,Pre,3,1,
 9,Pre,4,0,
@@ -135,6 +152,7 @@ PID,TestType,QID,Score,Confidence
 9,Pre,7,0,
 9,Pre,8,1,
 9,Pre,9,,3
+9,Post,1,,4.5
 9,Post,2,1,
 9,Post,3,1,
 9,Post,4,1,

@@ -1,0 +1,625 @@
+[
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T12:53:36.958Z",
+    "userId": "Emilius",
+    "zoneNumber": 0,
+    "language": "en",
+    "action": "session_start",
+    "details": {
+      "userName": "Emilius"
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:00:24.161Z",
+    "userId": "Emilius",
+    "zoneNumber": 0,
+    "language": "de",
+    "action": "pre_test_complete",
+    "details": {
+      "answers": [
+        {
+          "questionId": "q1",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q2",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q3",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q4",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q5",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q6",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q7",
+          "type": "mcq",
+          "mcqSelectedIndex": 0
+        },
+        {
+          "questionId": "q8",
+          "type": "mcq",
+          "mcqSelectedIndex": 0
+        },
+        {
+          "questionId": "q9",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        }
+      ],
+      "totalQuestions": 9,
+      "answeredCount": 9
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:03:30.339Z",
+    "userId": "Emilius",
+    "zoneNumber": 1,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "attempt": 1,
+      "rules": [
+        {
+          "key": "HabitatTemperature",
+          "requiredState": "high",
+          "label": "High Temp"
+        },
+        {
+          "key": "HasWings",
+          "requiredState": "low",
+          "label": "No Wings"
+        },
+        {
+          "key": "Attack",
+          "requiredState": "high",
+          "label": "High Attack"
+        }
+      ],
+      "fireCorrect": 20,
+      "fireTotal": 25,
+      "nonFireCorrect": 73,
+      "nonFireTotal": 75,
+      "totalCorrect": 93,
+      "totalPokemon": 100,
+      "accuracy": 93
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:04:54.344Z",
+    "userId": "Emilius",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "W",
+    "cardSymbol": "W",
+    "pokemonName": "Leafeon",
+    "prediction": "not-fire",
+    "actualType": "grass",
+    "isCorrect": true,
+    "matchedRules": 1,
+    "totalRules": 3
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:05:21.675Z",
+    "userId": "Emilius",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "V",
+    "cardSymbol": "V",
+    "pokemonName": "Bayleef",
+    "prediction": "not-fire",
+    "actualType": "grass",
+    "isCorrect": true,
+    "matchedRules": 1,
+    "totalRules": 3
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:05:41.230Z",
+    "userId": "Emilius",
+    "zoneNumber": 1,
+    "language": "de",
+    "cardId": "Z",
+    "cardSymbol": "Z",
+    "pokemonName": "Dialga",
+    "prediction": "not-fire",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 2,
+    "totalRules": 3
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:11:47.530Z",
+    "userId": "Emilius",
+    "zoneNumber": 2,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "rules": {
+        "fire": [
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "high",
+            "label": "High Temp"
+          },
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          }
+        ],
+        "water": [
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "low",
+            "label": "Low Temp"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          }
+        ],
+        "grass": [
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "low",
+            "label": "Low Attack"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "low",
+            "label": "Low Speed"
+          }
+        ],
+        "dragon": [
+          {
+            "key": "HasWings",
+            "requiredState": "high",
+            "label": "Has Wings"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "high",
+            "label": "High Altitude"
+          }
+        ]
+      },
+      "overallCorrect": 89,
+      "total": 100,
+      "overallAccuracy": 89,
+      "perTypeCorrect": {
+        "fire": 20,
+        "water": 24,
+        "grass": 24,
+        "dragon": 21
+      },
+      "perTypeTotal": {
+        "fire": 25,
+        "water": 25,
+        "grass": 25,
+        "dragon": 25
+      },
+      "perTypeAccuracy": {
+        "fire": 80,
+        "water": 96,
+        "grass": 96,
+        "dragon": 84
+      },
+      "tieCount": 7
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:12:02.874Z",
+    "userId": "Emilius",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "R",
+    "cardSymbol": "R",
+    "pokemonName": "Gyarados",
+    "prediction": "water",
+    "actualType": "water",
+    "isCorrect": true,
+    "matchedRules": 5,
+    "totalRules": 9
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:12:32.360Z",
+    "userId": "Emilius",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "N",
+    "cardSymbol": "N",
+    "pokemonName": "Charizard",
+    "prediction": "dragon",
+    "actualType": "fire",
+    "isCorrect": false,
+    "matchedRules": 5,
+    "totalRules": 9
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:12:54.651Z",
+    "userId": "Emilius",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "Q",
+    "cardSymbol": "Q",
+    "pokemonName": "Wailmer",
+    "prediction": "grass",
+    "actualType": "water",
+    "isCorrect": false,
+    "matchedRules": 7,
+    "totalRules": 9
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:17:38.309Z",
+    "userId": "Emilius",
+    "zoneNumber": 3,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "type": "fire",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "water",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "grass",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "dragon",
+          "isPure": true,
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 1,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": 1,
+          "HabitatAltitude": 2,
+          "HabitatTemperature": -1
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:17:56.517Z",
+    "userId": "Emilius",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "O",
+    "cardSymbol": "O",
+    "pokemonName": "Growlithe",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 66,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:18:21.629Z",
+    "userId": "Emilius",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "M",
+    "cardSymbol": "M",
+    "pokemonName": "Ninetales",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 75,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:18:46.111Z",
+    "userId": "Emilius",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "Y",
+    "cardSymbol": "Y",
+    "pokemonName": "Dragonite",
+    "prediction": "dragon",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 97,
+    "totalRules": 100
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:21:53.104Z",
+    "userId": "Emilius",
+    "zoneNumber": 4,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "card": "E",
+          "type": "grass",
+          "dataCount": 20
+        },
+        {
+          "card": "C",
+          "type": "fire",
+          "dataCount": 20
+        },
+        {
+          "card": "D",
+          "type": "water",
+          "dataCount": 20
+        },
+        {
+          "card": "F",
+          "type": "dragon",
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": 1,
+          "HabitatAltitude": 2,
+          "HabitatTemperature": -1
+        }
+      },
+      "correct": 87,
+      "total": 100,
+      "accuracy": 87,
+      "byType": {
+        "fire": {
+          "total": 25,
+          "correct": 22
+        },
+        "water": {
+          "total": 25,
+          "correct": 20
+        },
+        "grass": {
+          "total": 25,
+          "correct": 22
+        },
+        "dragon": {
+          "total": 25,
+          "correct": 23
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:22:09.126Z",
+    "userId": "Emilius",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "X",
+    "cardSymbol": "X",
+    "pokemonName": "Rayquaza",
+    "prediction": "dragon",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 98,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:22:26.403Z",
+    "userId": "Emilius",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "S",
+    "cardSymbol": "S",
+    "pokemonName": "Psyduck",
+    "prediction": "water",
+    "actualType": "water",
+    "isCorrect": true,
+    "matchedRules": 63,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:22:42.938Z",
+    "userId": "Emilius",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "P",
+    "cardSymbol": "P",
+    "pokemonName": "Slowpoke",
+    "prediction": "water",
+    "actualType": "water",
+    "isCorrect": true,
+    "matchedRules": 52,
+    "totalRules": 100
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:25:46.328Z",
+    "userId": "Emilius",
+    "zoneNumber": 0,
+    "language": "de",
+    "action": "post_test_complete",
+    "details": {
+      "answers": [
+        {
+          "questionId": "q1",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q2",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q3",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q4",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q5",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q6",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q7",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "q8",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "q9",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        },
+        {
+          "questionId": "f1",
+          "type": "mcq",
+          "mcqSelectedIndex": 4
+        },
+        {
+          "questionId": "f2",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        },
+        {
+          "questionId": "f3",
+          "type": "mcq",
+          "mcqSelectedIndex": 5
+        },
+        {
+          "questionId": "f4",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "f5",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        }
+      ],
+      "totalQuestions": 14,
+      "answeredCount": 14
+    }
+  }
+]

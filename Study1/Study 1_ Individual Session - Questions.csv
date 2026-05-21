@@ -1,0 +1,10 @@
+QID,Question About,Simplified Explanation,Scoring / Data Handling
+1,Self-rated understanding of each robot,Students rated how well they understood Alice and Bella from 1–5.,Moved to Understanding_Ratings; not included as correctness.
+2,Rule overgeneralization: red tomato,Tests whether students understand a broad rule like “red = apple” can misclassify a tomato.,"Correct option: A. Score is 1 if correct, 0 otherwise."
+3,Useful feature: zebra vs lion,"Tests whether students identify the more informative feature: stripes, not four legs.","Correct option: B. Score is 1 if correct, 0 otherwise."
+4,Generalization to unseen fish,Tests whether students think Bella can recognize a new kind of fish from learned visual examples.,"Correct option: A in this coding. Score is 1 if correct, 0 otherwise."
+5,Dataset bias: boy playing piano,Tests whether students recognize biased/spurious correlation in training data.,"Score is 1 for bias recognition, 0 for missing/confused/misunderstood explanations."
+6,Apples vs oranges: Alice or Bella,Compares rule-based and data-based approaches for a simple two-class visual task.,"Accepted options: A, B, or C because the item is comparison-based and justification-dependent; D/missing would be 0."
+7,20 kinds of fruits: scalability,Tests whether students see data-based learning as faster/more scalable with many categories.,"Correct option: B. Score is 1 if correct, 0 otherwise."
+8,Traffic lights and safety,Tests reasoning about safety-critical reliability; explicit rule can be preferable.,"Correct option: A. Score is 1 if correct, 0 otherwise."
+9,When to use Alice vs Bella + confidence,Open reflection plus student confidence from 1–5 stars.,Stored in Confidence column; Score left blank because it is not a correctness item.

@@ -1,0 +1,615 @@
+[
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T12:53:32.558Z",
+    "userId": "Schiggy",
+    "zoneNumber": 0,
+    "language": "en",
+    "action": "session_start",
+    "details": {
+      "userName": "Schiggy"
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T12:58:37.408Z",
+    "userId": "Schiggy",
+    "zoneNumber": 0,
+    "language": "en",
+    "action": "pre_test_complete",
+    "details": {
+      "answers": [
+        {
+          "questionId": "q1",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q2",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 5
+        },
+        {
+          "questionId": "q3",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q4",
+          "type": "mcq",
+          "mcqSelectedIndex": 0,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q5",
+          "type": "mcq",
+          "mcqSelectedIndex": 2,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q6",
+          "type": "mcq",
+          "mcqSelectedIndex": 1,
+          "confidenceRating": 4
+        },
+        {
+          "questionId": "q7",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        },
+        {
+          "questionId": "q8",
+          "type": "mcq",
+          "mcqSelectedIndex": 2
+        },
+        {
+          "questionId": "q9",
+          "type": "mcq",
+          "mcqSelectedIndex": 3
+        }
+      ],
+      "totalQuestions": 9,
+      "answeredCount": 9
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:00:21.494Z",
+    "userId": "Schiggy",
+    "zoneNumber": 1,
+    "language": "en",
+    "action": "training_validation",
+    "details": {
+      "attempt": 1,
+      "rules": [
+        {
+          "key": "HasWings",
+          "requiredState": "low",
+          "label": "No Wings"
+        },
+        {
+          "key": "Attack",
+          "requiredState": "high",
+          "label": "High Attack"
+        },
+        {
+          "key": "HabitatTemperature",
+          "requiredState": "high",
+          "label": "High Temp"
+        },
+        {
+          "key": "Defense",
+          "requiredState": "low",
+          "label": "Low Defense"
+        }
+      ],
+      "fireCorrect": 14,
+      "fireTotal": 25,
+      "nonFireCorrect": 74,
+      "nonFireTotal": 75,
+      "totalCorrect": 88,
+      "totalPokemon": 100,
+      "accuracy": 88
+    }
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:01:27.259Z",
+    "userId": "Schiggy",
+    "zoneNumber": 1,
+    "language": "en",
+    "action": "training_validation",
+    "details": {
+      "attempt": 2,
+      "rules": [
+        {
+          "key": "HasWings",
+          "requiredState": "low",
+          "label": "No Wings"
+        },
+        {
+          "key": "Attack",
+          "requiredState": "high",
+          "label": "High Attack"
+        },
+        {
+          "key": "HabitatTemperature",
+          "requiredState": "high",
+          "label": "High Temp"
+        },
+        {
+          "key": "Defense",
+          "requiredState": "low",
+          "label": "Low Defense"
+        }
+      ],
+      "fireCorrect": 14,
+      "fireTotal": 25,
+      "nonFireCorrect": 74,
+      "nonFireTotal": 75,
+      "totalCorrect": 88,
+      "totalPokemon": 100,
+      "accuracy": 88
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:02:16.997Z",
+    "userId": "Schiggy",
+    "zoneNumber": 1,
+    "language": "en",
+    "cardId": "L",
+    "cardSymbol": "L",
+    "pokemonName": "Ponyta",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 4,
+    "totalRules": 4
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:02:44.819Z",
+    "userId": "Schiggy",
+    "zoneNumber": 1,
+    "language": "en",
+    "cardId": "Z",
+    "cardSymbol": "Z",
+    "pokemonName": "Dialga",
+    "prediction": "not-fire",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 2,
+    "totalRules": 4
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:03:12.564Z",
+    "userId": "Schiggy",
+    "zoneNumber": 1,
+    "language": "en",
+    "cardId": "Y",
+    "cardSymbol": "Y",
+    "pokemonName": "Dragonite",
+    "prediction": "not-fire",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 1,
+    "totalRules": 4
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:07:22.571Z",
+    "userId": "Schiggy",
+    "zoneNumber": 2,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "rules": {
+        "fire": [
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "high",
+            "label": "High Temp"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "low",
+            "label": "Low Defense"
+          }
+        ],
+        "water": [
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "low",
+            "label": "Low Temp"
+          },
+          {
+            "key": "HabitatAltitude",
+            "requiredState": "low",
+            "label": "Low Altitude"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          }
+        ],
+        "grass": [
+          {
+            "key": "HasWings",
+            "requiredState": "low",
+            "label": "No Wings"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "low",
+            "label": "Low Attack"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          },
+          {
+            "key": "Speed",
+            "requiredState": "low",
+            "label": "Low Speed"
+          }
+        ],
+        "dragon": [
+          {
+            "key": "HasWings",
+            "requiredState": "high",
+            "label": "Has Wings"
+          },
+          {
+            "key": "Attack",
+            "requiredState": "high",
+            "label": "High Attack"
+          },
+          {
+            "key": "HabitatTemperature",
+            "requiredState": "high",
+            "label": "High Temp"
+          },
+          {
+            "key": "Defense",
+            "requiredState": "high",
+            "label": "High Defense"
+          }
+        ]
+      },
+      "overallCorrect": 88,
+      "total": 100,
+      "overallAccuracy": 88,
+      "perTypeCorrect": {
+        "fire": 22,
+        "water": 23,
+        "grass": 20,
+        "dragon": 23
+      },
+      "perTypeTotal": {
+        "fire": 25,
+        "water": 25,
+        "grass": 25,
+        "dragon": 25
+      },
+      "perTypeAccuracy": {
+        "fire": 88,
+        "water": 92,
+        "grass": 80,
+        "dragon": 92
+      },
+      "tieCount": 14
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:08:03.719Z",
+    "userId": "Schiggy",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "X",
+    "cardSymbol": "X",
+    "pokemonName": "Rayquaza",
+    "prediction": "dragon",
+    "actualType": "dragon",
+    "isCorrect": true,
+    "matchedRules": 5,
+    "totalRules": 16
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:08:28.947Z",
+    "userId": "Schiggy",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "N",
+    "cardSymbol": "N",
+    "pokemonName": "Charizard",
+    "prediction": "dragon",
+    "actualType": "fire",
+    "isCorrect": false,
+    "matchedRules": 7,
+    "totalRules": 16
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:09:04.350Z",
+    "userId": "Schiggy",
+    "zoneNumber": 2,
+    "language": "de",
+    "cardId": "R",
+    "cardSymbol": "R",
+    "pokemonName": "Gyarados",
+    "prediction": "dragon",
+    "actualType": "water",
+    "isCorrect": false,
+    "matchedRules": 6,
+    "totalRules": 16
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:13:17.435Z",
+    "userId": "Schiggy",
+    "zoneNumber": 3,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "type": "fire",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "water",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "grass",
+          "isPure": true,
+          "dataCount": 20
+        },
+        {
+          "type": "dragon",
+          "isPure": true,
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 1,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": 1,
+          "HabitatAltitude": 2,
+          "HabitatTemperature": -1
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:13:37.441Z",
+    "userId": "Schiggy",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "M",
+    "cardSymbol": "M",
+    "pokemonName": "Ninetales",
+    "prediction": "fire",
+    "actualType": "fire",
+    "isCorrect": true,
+    "matchedRules": 75,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:14:02.646Z",
+    "userId": "Schiggy",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "Q",
+    "cardSymbol": "Q",
+    "pokemonName": "Wailmer",
+    "prediction": "water",
+    "actualType": "water",
+    "isCorrect": true,
+    "matchedRules": 69,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:14:23.256Z",
+    "userId": "Schiggy",
+    "zoneNumber": 3,
+    "language": "de",
+    "cardId": "R",
+    "cardSymbol": "R",
+    "pokemonName": "Gyarados",
+    "prediction": "dragon",
+    "actualType": "water",
+    "isCorrect": false,
+    "matchedRules": 47,
+    "totalRules": 100
+  },
+  {
+    "type": "activity",
+    "timestamp": "2026-03-17T13:16:41.710Z",
+    "userId": "Schiggy",
+    "zoneNumber": 4,
+    "language": "de",
+    "action": "training_validation",
+    "details": {
+      "selectedPackages": [
+        {
+          "card": "D",
+          "type": "water",
+          "dataCount": 20
+        },
+        {
+          "card": "E",
+          "type": "grass",
+          "dataCount": 20
+        },
+        {
+          "card": "C",
+          "type": "fire",
+          "dataCount": 20
+        },
+        {
+          "card": "K",
+          "type": "mixed",
+          "dataCount": 20
+        }
+      ],
+      "totalTrainingData": 80,
+      "trainedWeights": {
+        "fire": {
+          "HasWings": -3,
+          "Speed": 1,
+          "Attack": 1,
+          "Defense": -1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": 2
+        },
+        "water": {
+          "HasWings": -3,
+          "Speed": 0,
+          "Attack": 0,
+          "Defense": 1,
+          "HabitatAltitude": -2,
+          "HabitatTemperature": -1
+        },
+        "grass": {
+          "HasWings": -3,
+          "Speed": -1,
+          "Attack": -1,
+          "Defense": 1,
+          "HabitatAltitude": 0,
+          "HabitatTemperature": 0
+        },
+        "dragon": {
+          "HasWings": 3,
+          "Speed": 0,
+          "Attack": 2,
+          "Defense": 0,
+          "HabitatAltitude": 1,
+          "HabitatTemperature": -1
+        }
+      },
+      "correct": 87,
+      "total": 100,
+      "accuracy": 87,
+      "byType": {
+        "fire": {
+          "total": 25,
+          "correct": 22
+        },
+        "water": {
+          "total": 25,
+          "correct": 20
+        },
+        "grass": {
+          "total": 25,
+          "correct": 22
+        },
+        "dragon": {
+          "total": 25,
+          "correct": 23
+        }
+      }
+    }
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:17:31.539Z",
+    "userId": "Schiggy",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "U",
+    "cardSymbol": "U",
+    "pokemonName": "Deerling",
+    "prediction": "grass",
+    "actualType": "grass",
+    "isCorrect": true,
+    "matchedRules": 42,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:17:47.738Z",
+    "userId": "Schiggy",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "T",
+    "cardSymbol": "T",
+    "pokemonName": "Petilil",
+    "prediction": "grass",
+    "actualType": "grass",
+    "isCorrect": true,
+    "matchedRules": 46,
+    "totalRules": 100
+  },
+  {
+    "type": "card_scan",
+    "timestamp": "2026-03-17T13:18:08.345Z",
+    "userId": "Schiggy",
+    "zoneNumber": 4,
+    "language": "de",
+    "cardId": "W",
+    "cardSymbol": "W",
+    "pokemonName": "Leafeon",
+    "prediction": "water",
+    "actualType": "grass",
+    "isCorrect": false,
+    "matchedRules": 37,
+    "totalRules": 100
+  }
+]
